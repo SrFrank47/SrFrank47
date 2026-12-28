@@ -31,14 +31,14 @@ Focused on backend development, API architecture, database design and full-stack
 
 ## Featured Projects
 
-### BCloud
-Multi-tenant SaaS e-commerce platform designed for Chilean liquor stores and minimarkets.
-
 ### PS5-DirectLAN
 Networking and automation project.
 
 ### Vulca Landing Page
 Web development and user interface project.
+
+### BCloud
+Multi-tenant SaaS e-commerce platform designed for Chilean liquor stores and minimarkets.
 
 ---
 
