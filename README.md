@@ -85,18 +85,30 @@ A Discord integration project exploring voice notifications and automation.
 
 ---
 
+---
+
 ## GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=SrFrank47&show_icons=true&hide_border=true&theme=github_dark&rank_icon=github)
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api?username=SrFrank47&show_icons=true&hide_border=true&theme=github_dark&rank_icon=github" alt="GitHub Statistics" />
+</p>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=SrFrank47&layout=compact&hide_border=true&theme=github_dark)
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=SrFrank47&layout=compact&hide_border=true&theme=github_dark" alt="Most Used Languages" />
+</p>
 
 ---
 
 ## Connect
 
-[![GitHub](https://img.shields.io/badge/GitHub-SrFrank47-181717?style=flat-square&logo=github)](https://github.com/SrFrank47)
+<p align="center">
+  <a href="https://github.com/SrFrank47">
+    <img src="https://img.shields.io/badge/GitHub-SrFrank47-181717?style=for-the-badge&logo=github" alt="GitHub Profile" />
+  </a>
+</p>
 
 ---
 
-<sub>Building, exploring and improving software systems through engineering.</sub>
+<p align="center">
+  <sub>Building, exploring and improving software systems through engineering.</sub>
+</p>
