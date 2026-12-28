@@ -1,16 +1,47 @@
-## Hi there 👋
+# Hi, I'm Frank
 
-<!--
-**SrFrank47/SrFrank47** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Software Engineer | Backend & Full-Stack Development
 
-Here are some ideas to get you started:
+Software engineer interested in designing and building reliable, scalable software systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Focused on backend development, API architecture, database design and full-stack applications.
+
+---
+
+## Technical Interests
+
+- Backend Development
+- Software Architecture
+- REST API Design
+- Database Design
+- Multi-tenant Applications
+- Full-Stack Development
+
+## Technologies
+
+**Languages:** TypeScript, JavaScript, Python
+
+**Backend:** Node.js, NestJS
+
+**Frontend:** React, Next.js
+
+**Database:** PostgreSQL, Redis
+
+**Tools:** Git, GitHub, Docker
+
+## Featured Projects
+
+### BCloud
+Multi-tenant SaaS e-commerce platform designed for Chilean liquor stores and minimarkets.
+
+### PS5-DirectLAN
+Networking and automation project.
+
+### Vulca Landing Page
+Web development and user interface project.
+
+---
+
+## Contact
+
+- GitHub: [@SrFrank47](https://github.com/SrFrank47)
